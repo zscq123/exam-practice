@@ -2,7 +2,7 @@
 <html lang="zh-CN"><head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#f6f8f5">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-exDoKVEzllKIweAjv5ERp+0e7f0pvjnrk6NG7V/rr8c='; style-src 'self' 'unsafe-inline'; connect-src https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'self'"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-n4HpjJD++hNslOCOwBDw0Cq8/7XZOHEnuVmccsiM0a4='; style-src 'self' 'unsafe-inline'; connect-src https://api.github.com; object-src 'none'; base-uri 'none'; form-action 'none'; worker-src 'self'"><meta name="referrer" content="no-referrer">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon192.png"><title>期末随练 · 三科复习</title>
 <style>*{box-sizing:border-box}body{margin:0;background:#f5f8f5;color:#192f2a;font:16px/1.65 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;--green:#076456;--line:#e1e9e4;--dim:#61756f}button,input,textarea{font:inherit;color:inherit}button{border:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:none;padding:10px 14px;line-height:1.45;border-radius:12px;font-weight:600;transition:.16s}button:active{transform:scale(.98)}button:disabled{cursor:default}button:focus-visible,textarea:focus{outline:3px solid #51b8a4;outline-offset:2px}svg{flex:none}h1,h2,h3,h4,p{margin:0}h1{font-size:clamp(23px,3vw,32px);line-height:1.35}h2{font-size:22px}h3{font-size:20px}h4{margin:18px 0 10px}p,small,footer{color:var(--dim)}small{font-size:14px;font-weight:500}p{margin:10px 0}header{background:white;border-bottom:1px solid var(--line)}.bar,.row,.heading,nav,.actions{display:flex;align-items:center;justify-content:space-between;gap:10px}.bar,main{max-width:1060px;margin:auto;padding:0 32px}.bar{height:78px}.brand{padding:0;font-size:22px;font-weight:800}.square{padding:10px;color:var(--dim);background:#f2f6f4}nav button,.link,summary{font-size:15px;color:var(--dim)}.link,summary{color:var(--green);padding:8px 0;cursor:pointer}.active,nav button:hover,.square:hover,.soft{color:var(--green);background:#e6f4ee}em{background:#fcead0;color:#99470b;border-radius:20px;font:600 12px/20px sans-serif;min-width:20px;padding:0 5px}main{padding-top:32px;padding-bottom:80px}.narrow{max-width:760px;margin:auto}.hero{background:linear-gradient(111deg,#075448,#0c6a59);color:white;border-radius:24px;overflow:hidden;position:relative;padding:30px 38px}.hero small,.hero p{color:#d7eee5}.hero h1{margin-top:10px;letter-spacing:.4px}.hero p{margin:4px 0 20px}.hero>*:not(svg){position:relative}.art{position:absolute;height:100%;right:2%;top:0}.lime,.primary,.soft{padding:12px 22px}.lime{background:#d3f890;color:#133d33}.primary{background:var(--green);color:white}.primary:disabled{opacity:.45}.heading{margin:26px 0 13px}.cards,.shortcuts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.panel,.course,.shortcuts button{background:white;border:1px solid var(--line);box-shadow:0 4px 12px #133d3304;border-radius:20px}.course{display:block;text-align:left;padding:23px;--c:#107662;--bg:#e0f5ec}.c1{--c:#6256ae;--bg:#eeebff}.c2{--c:#b96022;--bg:#fff0dc}.badge{display:grid;place-items:center;border-radius:14px;width:48px;height:48px;background:var(--bg);color:var(--c)}.course .row{color:var(--c)}.course h3{margin:17px 0 4px}.course p{font-size:14px;font-weight:400;margin:0}.track{height:6px;background:#e5ede8;border-radius:10px;overflow:hidden;margin:14px 0 20px}.track i{display:block;height:100%;background:var(--c,var(--green));border-radius:inherit}.course .track{margin:24px 0 10px}.shortcuts button{padding:20px 22px;justify-content:flex-start;border-radius:16px}.shortcuts small{margin-left:auto}.shortcuts svg{color:var(--dim)}footer{text-align:center;font-size:14px;margin-top:28px}
 .panel{padding:28px;margin-top:16px}.group:first-child h4{margin-top:0}.chips,.options{display:flex;flex-wrap:wrap;gap:10px}.chips button:not(.primary),.option{border:1px solid var(--line)}.chips .active,.option.selected{border-color:var(--green);color:var(--green);background:#e8f6ef}label{display:block;margin:20px 0;color:var(--dim)}input[type=checkbox]{accent-color:var(--green);width:18px;height:18px;vertical-align:-3px}.full{width:100%;margin-top:15px}details{margin-top:12px}.item{display:flex;width:100%;padding:14px 0;border-bottom:1px solid var(--line);justify-content:flex-start;font-size:15px;text-align:left;font-weight:500;border-radius:0}.row.item{justify-content:space-between}.sheet{max-height:40vh;overflow:auto}.sheet button{min-width:48px}.card .row{margin-bottom:12px}.card h3{margin:12px 0 22px;font-size:19px;font-weight:600;line-height:1.8}.tag{padding:5px 10px;background:#e8f6ef;border-radius:8px;color:var(--green);font-weight:600;font-size:14px}.starred svg{fill:#ffbd57;color:#d5881b}.option{width:100%;padding:14px 16px;justify-content:flex-start;text-align:left;gap:14px;line-height:1.6;font-weight:500;overflow-wrap:anywhere}.judge .option{flex:1}.option b,.steps b{min-width:30px;line-height:30px;text-align:center;background:#f2f5f4;border-radius:8px}.option.selected b,.option.right b{background:#0c7b64;color:white}.option.right{background:#e5f7eb;border-color:#45a584}.option.bad{background:#fff1ee;border-color:#da8878}.bad b{background:#b74532;color:white}.actions{margin-top:24px}.actions button{flex:1}.actions small+button{max-width:48%}.text{white-space:pre-wrap;overflow-wrap:anywhere}textarea{resize:vertical;margin-top:12px;padding:15px;border:1px solid #cedbd6;width:100%;border-radius:12px}.steps,.tip,.answer{margin-top:18px;background:#f1f7f3;border-radius:14px;padding:18px;line-height:1.85}.steps p{color:inherit;display:flex;gap:10px;align-items:start}.steps b{background:white;color:var(--green)}.steps button{display:block}.answer strong{color:var(--green)}.explain,.answer .text{margin-top:10px}.note,#warning{background:#fff3d9;padding:10px 14px;border-radius:10px;color:#83501e;margin-bottom:10px}#toast:not(:empty){position:fixed;bottom:18%;left:50%;transform:translateX(-50%);background:#133d33;color:white;padding:10px 22px;border-radius:16px;pointer-events:none}
@@ -21,6 +21,59 @@
 .bar{gap:4px}nav{margin:auto}#sync.bad{background:#fff1dc}
 @media(min-width:691px) and (max-width:880px){nav button{padding:6px;gap:3px}.brand{font-size:18px}}
 @media(max-width:690px){#sync{margin-left:auto}}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0}
+.metrics>div{background:white;border-radius:15px;padding:12px 18px;border:1px solid var(--line)}
+.metrics b{display:block;font-size:22px;font-variant-numeric:tabular-nums}
+.setting{display:flex;align-items:center;justify-content:space-between;margin:14px 0;gap:6px;flex-wrap:wrap}
+.setting input[type=checkbox]{height:22px;width:22px}
+input{accent-color:#0c7862}
+input[type=search],input[type=date]{padding:10px;background:transparent;border:1px solid #9cb5ab;border-radius:12px}
+input[type=search],.full{width:100%;margin:12px 0}
+.item{display:block;text-align:left;width:100%;border-bottom:1px solid var(--line);font-weight:400;overflow-wrap:anywhere}
+.training main{padding-top:10px;padding-bottom:calc(122px + env(safe-area-inset-bottom))}
+.training .track{margin:6px 0}
+.card{margin-top:12px}
+.card h3{margin:14px 0}
+.card .row{margin-bottom:6px}
+.option{border:2px solid var(--line);opacity:1;transition:none}
+.option i{font-style:normal;font-size:14px;font-weight:bold;margin-left:auto;white-space:nowrap}
+.option.selected{--tone:#1c56b4;--wash:#e5efff}
+.right,.pass{--tone:#087043;--wash:#d9f9e4}
+.bad,.fail{--tone:#b31d2b;--wash:#ffe4e4}
+.miss{--tone:#905000;--wash:#fff0c5}
+.option:is(.selected,.right,.bad,.miss),.chips button:is(.right,.bad,.miss),details strong:is(.right,.bad,.miss),.feedback{background:var(--wash);color:var(--tone);border-color:var(--tone)}
+.option:is(.selected,.right,.bad,.miss) b{background:var(--tone);color:#fff}
+.feedback{display:flex;gap:6px;flex-wrap:wrap;justify-content:space-between;border-radius:12px;padding:12px 16px;margin-top:14px;border-left:5px solid}
+.answer{margin-top:10px}
+.sheet{max-height:28vh;overflow:auto}
+.dock{position:fixed;z-index:4;bottom:0;left:0;right:0;margin:auto;max-width:790px;padding:12px 14px calc(12px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:white;box-shadow:0 -6px 26px #1029200a;border-radius:18px 18px 0 0}
+.dock button{position:relative;overflow:hidden;min-height:48px;touch-action:manipulation;white-space:nowrap;padding:10px 5px}
+.dock i{position:absolute;bottom:0;left:0;right:0;background:#bfea7b;height:5px;transform-origin:left}
+.dock button+small{flex:1;text-align:center}
+.large .card h3{font-size:23px}
+.large .option,.large .card .text:not(h3),.large .steps{font-size:20px}
+.dark{background:#101e1d;color:#e4f4ed;--green:#8be5c2;--line:#39524d;--dim:#bbcec9;color-scheme:dark}
+.dark :is(.metrics>div,.panel,.course,.shortcuts button,header,nav,.dock,textarea){background:#1a2d2a}
+.dark :is(.answer,.steps,.tip,.square,.soft,.active,nav button:hover,.track,.tag){background:#29443d;color:#bcf4df}
+.dark .primary{background:#126958}
+.dark .option:not(.right,.bad,.selected,.miss){background:#1a2d2a;color:#e4f4ed}
+.dark .option:not(.right,.bad,.selected,.miss) b,.dark .steps b{background:#314942}
+.dark .course .row{color:#bedbd1}
+@media(max-width:690px){
+ .training nav{display:none}
+ .metrics{margin:12px 0;gap:5px}
+ .metrics>div{padding:9px 0;text-align:center;border-radius:12px}
+ .metrics small{font-size:12px}
+ .metrics b{font-size:16px}
+ .training .link{font-size:14px;gap:4px}
+ .option{gap:8px;padding:10px 9px}
+ .option i{font-size:13px}
+ .card{padding:13px}
+ .card h3{margin:10px 0}
+ .setting{font-size:14px}
+ .feedback{font-size:14px;padding:10px}
+ .dock button{font-size:14px}
+}
 </style>
 </head><body class="locked"><header><div class="bar"><button class="brand" data-do="home"><svg viewBox="0 0 40 40" width="36" height="36"><rect width="40" height="40" rx="12" fill="#086356"/><path d="M9 13l11 4 11-4v15l-11 4-11-4z" fill="#fff"/><path d="M20 18v14" stroke="#086356" stroke-width="2"/><path d="m15 8 4 4 7-7" fill="none" stroke="#d1fa7f" stroke-width="3"/></svg>期末随练</button><nav></nav><button id="sync" aria-live="polite" title="点击立即同步">连接中</button><button aria-label="进度备份" class="square" data-do="backup"></button></div></header>
 <div id="warning" hidden>浏览器未允许保存，请在退出前导出进度。</div>
@@ -107,9 +160,14 @@ const paths={home:'M3 10l9-7 9 7v11h-6v-7H9v7H3Z',book:'M12 6Q8 3 2 5V20Q7 18 12
 const ico=(k,size=19)=>`<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${paths[k]}"/></svg>`
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const btn=(d,label,cl='',disabled=false)=>`<button class="${cl}" data-do="${d}" ${disabled?'disabled':''}>${label}</button>`
-const KEY=prefix+'progress'
-let state={log:{},mix:false}, view='home', scope=-1,kind='',unit='', mode='all', order='顺序', amount=10, chosen=[],revealed=false,graded=false,draft='',steps=0,hint=false,showList=false,notice
-try{state=JSON.parse(storage.getItem(KEY))||state}catch{$('#warning').hidden=false}
+const KEY=prefix+'progress', optionsKey=prefix+'display'
+let state={log:{},mix:false},view='home',scope=-1,kind='',unit='',mode='all',order='顺序',amount=20,format='连练',query='',notice,last
+let chosen=[],revealed=false,draft='',steps=0,hint=false,showList=false,hold=false,autoTimer,guessBase,explain=false
+let pref={pace:1.6,auto:true,instant:true,large:false,dark:false}
+try{
+ state=JSON.parse(storage.getItem(KEY))||state
+ Object.assign(pref,JSON.parse(storage.getItem(optionsKey)))
+}catch{$('#warning').hidden=false}
 let timer,busy=false,rerun=false,stopped=false,dirty=true
 let prevSession=JSON.stringify(state.session),prevMix=state.mix
 const statusBtn=el('sync')
@@ -121,9 +179,10 @@ function persist(){
  prevSession=JSON.stringify(state.session);prevMix=state.mix
  try{storage.setItem(KEY,JSON.stringify(state))}catch{el('warning').hidden=false}
 }
-function schedule(delay=1300){
+function schedule(delay=5000){
+ if(timer&&delay===5000)return
  clearTimeout(timer)
- timer=setTimeout(sync,delay)
+ timer=setTimeout(()=>{timer=null;sync()},delay)
 }
 function save(){
  if(stopped)return
@@ -139,7 +198,14 @@ function mergeItem(a={},b={}){
  const record=(a.time||0)>(b.time||0)?a:b
  const fav=(a.changed||0)>(b.changed||0)?a:b
  const t={}
- if(record.time)Object.assign(t,{time:record.time,due:record.due,wrong:!!record.wrong,streak:record.streak})
+ if(Number.isFinite(record.time)){
+ for(const key of ['time','due','streak','attempts','today','todayRight','span','level','errors','wins']){
+ if(Number.isFinite(record[key]))t[key]=record[key]
+ }
+ t.wrong=!!record.wrong
+ if(typeof record.day==='string')t.day=record.day
+ if(Array.isArray(record.recent))t.recent=record.recent.slice(-8)
+ }
  if(fav.changed)Object.assign(t,{star:!!fav.star,changed:fav.changed})
  return t
 }
@@ -149,8 +215,9 @@ function combine(a,b){
  for(const id of Object.keys(a.log))if(byId.has(id))log[id]=mergeItem(a.log[id],b.log[id])
  const sess=(a.sessionAt||0)>(b.sessionAt||0)?a:b,prefs=(a.mixAt||0)>(b.mixAt||0)?a:b
  const s=sess.session
- if(s&&(!Array.isArray(s.ids)||!s.ids[s.index]||!s.ids.every(id=>byId.has(id))||!s.results))throw Error('文件异常')
- return {version:1,log,sessionAt:sess.sessionAt||0,mixAt:prefs.mixAt||0,mix:!!prefs.mix,session:s}
+ if(s)validateSession(s)
+ const plan=(a.planAt||0)>(b.planAt||0)?a:b
+ return {version:1,log,planAt:plan.planAt||0,dates:plan.dates||{},sessionAt:sess.sessionAt||0,mixAt:prefs.mixAt||0,mix:!!prefs.mix,session:s}
 }
 function applyMerged(next){
  if(view==='quiz'&&next.sessionAt>(state.sessionAt||0)){
@@ -160,13 +227,13 @@ function applyMerged(next){
  const changed=JSON.stringify(state)!==JSON.stringify(next)
  state=next
  persist()
- if(changed&&view!=='quiz'&&!document.querySelector('details[open]'))render()
+ if(changed&&view!=='quiz'&&!document.activeElement.matches('input')&&!document.querySelector('details[open]'))render()
 }
 
 async function sync(){
  if(stopped)return
  if(busy){rerun=true;return}
- clearTimeout(timer)
+ clearTimeout(timer);timer=null
  busy=true
  status('同步中…')
  try{
@@ -181,7 +248,7 @@ async function sync(){
  try{await api('progress',{message:'Sync practice progress',sha,content:encodeJSON(merged)})}
  catch(e){if(e.status===409&&i<2)continue;throw e}
  }
- if(dirty)rerun=true
+ if(dirty)schedule()
  status(dirty?'待同步':'已同步')
  return
  }
@@ -209,7 +276,7 @@ function startSync(){
  if(e.target.closest('#signout')){
  if(!confirm((dirty||busy?'可能有未同步的练习，请先导出备份。':'')+'确定清除此设备上的令牌、题库和练习缓存？'))return
  stopped=true
- for(const store of [sessionStorage,localStorage])for(const key of [KEY,tokenKey,bankKey])store.removeItem(key)
+ for(const store of [sessionStorage,localStorage])for(const key of [KEY,optionsKey,tokenKey,bankKey])store.removeItem(key)
  location.reload()
  }
  })
@@ -221,216 +288,488 @@ function startSync(){
  sync()
 }
 
-const rec=x=>state.log[x.id]||{}, due=x=>rec(x).due<=Date.now(), done=x=>!!rec(x).time
-function toast(s){$('#toast').textContent=s;clearTimeout(notice);notice=setTimeout(()=>$('#toast').textContent='',2300)}
-
-const sections={home:'练习',clock:'待复习',book:'错题本',star:'收藏'}, titles={...sections,all:'自由组题'}
-function base(){return bank.filter(x=>(scope<0||x.course===courses[scope])&&(mode==='all'||(mode==='clock'?due(x):mode==='book'?rec(x).wrong:rec(x).star)))}
-function pool(){return base().filter(x=>(!kind||kind===x.k)&&(!unit||unit===x.unit)&&(order!=='未练'||!done(x)))}
-function meter(a,b){return `<div class="track"><i style="width:${100*a/(b||1)}%"></i></div>`}
+const rec=x=>state.log[x.id]||{},done=x=>!!rec(x).time
+const rates=['忘了','答错','猜对','模糊','答对'], levels=['未练','陌生','模糊','熟悉','掌握','熟练']
+const count=obj=>Object.keys(obj||{}).length
+function toast(t){$('#toast').textContent=t;clearTimeout(notice);notice=setTimeout(()=>$('#toast').textContent='',2400)}
+function day(ms=Date.now()){
+ const t=new Date(ms)
+ return new Date(ms-t.getTimezoneOffset()*60000).toISOString().slice(0,10)
+}
+function dateOf(i){return state.dates?.[i]||''}
+function days(i){
+ const d=dateOf(i)
+ return d?Math.round((Date.parse(d)-Date.parse(day()))/86400000):Infinity
+}
+function stage(i){
+ const n=days(i)
+ return n<0||n>7?'日常':n<=1?'突击':'冲刺'
+}
+function level(t){
+ return t.level??(!t.time?0:t.wrong?1:t.streak?Math.min(5,2+t.streak):2)
+}
+function mastered(x){return level(rec(x))>=4}
+const subject=x=>courses.indexOf(x.course)
+function interval(t,i){
+ const base=t.span||Math.max(5,Math.round((t.due-t.time)/60000)||5)
+ return Math.min(base,({日常:Infinity,冲刺:level(t)<4?360:1440,突击:level(t)<4?60:240})[stage(i)])
+}
+const deadline=x=>done(x)?rec(x).time+interval(rec(x),subject(x))*60000:Infinity
+const due=x=>deadline(x)<=Date.now()
+const timeName=m=>m<60?m+' 分钟':m<1440?+(m/60).toFixed(1)+' 小时':+(m/1440).toFixed(1)+' 天'
+function gradeRecord(x,r,old){
+ const time=Date.now(),today=day(time),same=old.day===today,correct=r===4
+ const streak=correct?(old.streak||0)+1:0,errors=(old.errors||0)+(r<=1?1:0)
+ // Repeating a freshly seen answer should not by itself graduate a card.
+ const spaced=!old.time||time-old.time>=30*60000
+ const wins=correct?Math.min(6,(old.wins??Math.max(0,level(old)-2))+(spaced?1:0)):0
+ const lv=correct?Math.min(5,2+wins):r<=1?1:2
+ const span=correct?(wins?Math.max(60,Math.round([0,720,1440,4320,7200,10080,20160][wins]/(1+Math.min(4,errors)*.25))):30):[5,10,25,60][r]
+ const t={...old,time,streak,errors,level:lv,span,wins,wrong:r<=1||!!old.wrong&&wins<2,
+  attempts:(old.attempts??(old.time?1:0))+1,day:today,today:(same?old.today:0)+1,
+  todayRight:(same?old.todayRight:0)+(r>=2&&r!==3?1:0),recent:[...(old.recent||[]),r].slice(-8)}
+ t.due=time+interval(t,subject(x))*60000
+ return t
+}
+function prioritize(xs){
+ const now=Date.now(),rank=x=>{
+ const t=rec(x),late=(now-deadline(x))/3600000
+ return ({日常:0,冲刺:20,突击:55})[stage(subject(x))]+(due(x)?90+Math.min(24,late):!done(x)?56:0)
+ +(t.wrong?18:0)+Math.min(12,(t.errors||0)*3)-level(t)*3
+ }
+ return shuffle(xs.slice()).map(x=>[x,rank(x)]).sort((a,b)=>b[1]-a[1]).map(([x])=>x)
+}
+function daily(){
+ const xs=bank.filter(x=>due(x)||!done(x))
+ return prioritize(xs.length?xs:bank)
+}
+function meter(n,total){return `<div class="track"><i style="width:${100*n/(total||1)}%"></i></div>`}
 function home(){
- const ss=state.session, count=bank.filter(done).length, review=bank.filter(due).length
+ const ss=state.session,review=bank.filter(due).length,seen=bank.filter(done).length
+ const ts=Object.values(state.log).filter(t=>t.day===day())
+ const num=ts.reduce((n,t)=>n+t.today,0),right=ts.reduce((n,t)=>n+t.todayRight,0)
  return `<section class="hero">
  <svg viewBox="0 0 400 230" class="art" fill="none"><g stroke="#83cdbb" opacity=".24"><circle cx="216" cy="124" r="80"/><circle cx="216" cy="124" r="105"/><circle cx="216" cy="124" r="130"/></g>
  <path id="road" d="M44 255C40 144 289 221 262 156S76 150 135 86S315 101 337 35" stroke="#36867a" stroke-width="38"/><use href="#road" stroke="#c2ecdd" stroke-width="2" stroke-dasharray="8 8"/>
  <circle cx="337" cy="35" r="6" fill="white"/><g transform="translate(164 139) rotate(-12)"><circle r="33" fill="#d3f890"/><path d="m-14 0 10 10 18-20" stroke="#0b5649" stroke-width="7"/></g><path d="M259 64v-51l36 13-36 11" stroke="#ffbc78" fill="#ffbc78" stroke-width="3"/></svg>
- <small>本学期进度　${count} / ${bank.length} 题</small>
- <h1>${ss?'接着上次练习':review?'有 '+review+' 题到期了':'先练 10 题，找找手感'}</h1>
- <p>${ss?esc(ss.title)+'　'+Object.keys(ss.results).length+' / '+ss.ids.length:review?'先试着回忆，再核对答案。':'从三门课的客观题中随机抽取。'}</p>
- ${btn(ss?'resume':review?'review':'quick',(ss?'继续练习':review?'开始复习':'随机练习')+ico('go'),'lime')}</section>
+ 
+ <small>期末随练　/　今日计划</small>
+ <h1>${ss?'接着上次练习':review?review+' 题待复习':'开始今日连练'}</h1>
+ <p>${ss?esc(ss.title)+' · '+count(ss.results)+' / '+ss.ids.length:'优先到期与临考题，穿插陌生题'}</p>
+ ${btn(ss?'resume':'daily',(ss?'继续练习':'智能连练')+ico('go'),'lime')}</section>
+ <div class="metrics">${[['今日作答',num+' 次'],['今日答对率',num?Math.round(right/num*100)+'%':'—'],['到期复习',review+' 题'],['已掌握',bank.filter(mastered).length+' 题']].map(([a,b])=>`<div><small>${a}</small><b>${b}</b></div>`).join('')}</div>
  <div class="heading"><h2>我的课程</h2>${btn('scope:-1','自由组题 '+ico('list'),'link')}</div><div class="cards">
- ${courses.map((name,i)=>{let xs=bank.filter(x=>x.course===name),n=xs.filter(done).length
- return btn('scope:'+i,`<div class="row"><b class="badge">${ico(['road','math','econ'][i],25)}</b>${ico('go')}</div><h3>${name}</h3><p>${kinds.filter(k=>xs.some(x=>x.k===k)).join(' · ')}</p>${meter(n,xs.length)}<div class="row"><small>已练 ${n} / ${xs.length}</small><strong>${Math.round(n*100/xs.length)}%</strong></div>`,'course c'+i)}).join('')}</div>
+ ${courses.map((name,i)=>{
+ const xs=bank.filter(x=>subject(x)===i),n=xs.filter(done).length,m=xs.filter(mastered).length
+ return btn('scope:'+i,`<div class="row"><b class="badge">${ico(['road','math','econ'][i],25)}</b>${ico('go')}</div>
+ <h3>${name}</h3><p>${stage(i)} · ${xs.filter(due).length} 待复习 · ${xs.filter(x=>rec(x).wrong).length} 错题</p>
+ ${meter(n,xs.length)}<div class="row"><small>已练 ${n} / ${xs.length}</small><strong>掌握 ${m}</strong></div>`,'course c'+i)
+ }).join('')}</div>
+ <div class="heading"><h2>专项练习</h2>${btn('backup','考试日期与设置','link')}</div>
+ <div class="shortcuts">${[['填空','遮挡背诵'],['简答','简答回忆'],['计算','计算题讲解']].map(([k,t])=>btn('kind:'+k,t+' <small>'+bank.filter(x=>x.k===k).length+' 题</small>'+ico('go',16))).join('')}</div>
+ <footer>已覆盖 ${seen} / ${bank.length} 题 · ${btn('backup','同步与备份','link')}</footer>`
+}
 
- <div class="heading"><h2>专项练习</h2></div><div class="shortcuts">${[['填空','遮挡背诵'],['简答','简答回忆'],['计算','计算题讲解']].map(([k,t])=>btn('kind:'+k,t+' <small>'+bank.filter(x=>x.k===k).length+' 题</small>'+ico('go',16))).join('')}</div>
- <footer>GitHub 私有仓库 · ${btn('backup','同步与备份','link')}</footer>`
-}
-function group(name,key,items,cur){
- return `<div class="group"><h4>${name}</h4><div class="chips">${items.map(([val,label])=>btn(key+':'+val,label,cur===val?'active':'')).join('')}</div></div>`
-}
+const sections={home:'练习',clock:'待复习',book:'错题本',star:'收藏'}
 const back=()=>btn('home',ico('back')+' 返回首页','link')
+function group(name,key,items,cur){
+ return `<div class="group"><h4>${name}</h4><div class="chips">${items.map(([val,label])=>btn(key+':'+val,esc(label),cur===val?'active':'')).join('')}</div></div>`
+}
+const picker=(title,key,items,sel)=>group(title,key,items.map(x=>[x,x]),sel)
+function auto(x){return (x.opts||x.k==='判断')&&!x.note}
+function eligible(){
+ return bank.filter(x=>(scope<0||subject(x)===scope)&&(mode==='all'||(mode==='clock'?due(x):mode==='book'?rec(x).wrong:rec(x).star)))
+}
+function pool(){
+ return eligible().filter(x=>(!unit||x.unit===unit)&&(!kind||kind===x.k)&&(order!=='未练'||!done(x))&&(format!=='模拟考试'||auto(x))&&(!query||x.q.includes(query)))
+}
 function setup(){
- const xs=base(), ys=xs.filter(x=>!unit||x.unit===unit),zs=pool()
+ const xs=eligible(),ys=xs.filter(x=>!unit||x.unit===unit),zs=pool()
  const units=[...new Set(xs.map(x=>x.unit))]
- const next=bank.filter(x=>rec(x).due>Date.now()).sort((a,b)=>rec(a).due-rec(b).due)[0]
- return `<div class="narrow">${back()}<div class="heading"><h2>${mode==='all'?courses[scope]||titles.all:titles[mode]}</h2><small>${zs.length} 题可练</small></div>
+ return `<div class="narrow">${back()}<div class="heading"><h2>${courses[scope]||sections[mode]||'自由组题'}</h2><small>${zs.length} 题可练</small></div>
  <div class="panel">
  ${group('课程','course',[[-1,'全部'],...courses.map((c,i)=>[i,c])],scope)}
- ${xs.length?`${scope>=0?group('章节','unit',[['','全部'],...units.map(u=>[u,u])],unit):''}
+ ${xs.length?`${scope>=0?group('章节','unit',[['','全部'],...units.map(u=>[esc(u),u])],unit):''}
  ${group('题型','type',[['','全部'],...kinds.filter(k=>ys.some(x=>x.k===k)).map(k=>[k,k+' '+ys.filter(x=>x.k===k).length])],kind)}
- ${group('出题方式','order',[['顺序','顺序'],['随机','随机'],['未练','仅未练']],order)}
+ ${picker('练习模式','format',['连练','背题','模拟考试'],format)}
+ ${format==='模拟考试'?'<p>仅含可自动判分的客观题，每题 1 分。限时 30 分钟，交卷后显示答案。</p>':''}
+ ${picker('出题顺序','order',['顺序','随机','未练','薄弱优先'],order)}
  ${group('每轮题数','amount',[[10,'10 题'],[20,'20 题'],[50,'50 题'],[0,'全部']],amount)}
  <label><input type="checkbox" id="mix" ${state.mix?'checked':''}> 打乱选项顺序（保留原字母）</label>
- ${state.session?'<p>开始新一轮会替换上次的答题位置，已记录的成绩会保留。</p>':''}
- ${btn('start',zs.length?'开始练习 · '+Math.min(zs.length,amount||Infinity)+' 题':'当前范围已练完','primary full',!zs.length)}
- <details><summary>浏览题目 · 点击从该题开始</summary>${zs.map((x,i)=>btn('from:'+i,(i+1)+'. '+x.k+'　'+esc(x.q.slice(0,48)),'item')).join('')}</details>`:'<p>'+({clock:'没有到期的题。'+(next?'下次复习：'+new Date(rec(next).due).toLocaleString():''),book:'答错或标为「忘了」的题会出现在这里，独立答对两次后移出。',star:'点击题目右上角的星标即可收藏。'}[mode]||'该课程暂无题目。')+'</p>'}
+ <input id="search" type="search" placeholder="搜索当前范围内的题干" value="${esc(query)}">
+ ${btn('start',zs.length?'开始'+format+' · '+Math.min(amount||Infinity,zs.length)+' 题':'当前范围没有匹配题目','primary full',!zs.length)}
+ <details ${query?'open':''}><summary>浏览题目 · 从指定题目开始</summary>${zs.map((x,i)=>btn('from:'+i,(i+1)+'. '+x.k+'　'+esc(x.q.slice(0,48)),'item')).join('')}</details>`:'<p>这个范围还没有题目，请换个课程看看。</p>'}
  </div></div>`
 }
 function shuffle(a){for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
-function start(xs,title){
+function configure(i,m='all',k=''){
+ scope=i;mode=m;kind=k;unit=query='';order=m==='all'?'顺序':'薄弱优先';amount=20;format='连练';go('setup')
+}
+function start(xs,title,style='连练'){
  if(!xs.length)return render()
- state.session={ids:xs.map(x=>x.id),index:0,title,results:{},mix:state.mix}
+ if(state.session&&!confirm('开始新一轮？原练习的位置会被替换，已登记的成绩保留。'))return
+ state.session={ids:xs.map(x=>x.id),index:0,title,results:{},mix:state.mix,style,queue:[]}
+ if(style==='模拟考试')state.session.until=Date.now()+1800000
  save();reset();go('quiz')
 }
-function reset(){chosen=[];revealed=graded=hint=showList=false;draft='';steps=0}
-function current(){let s=state.session;return byId.get(s.ids[s.index])}
-
-const rates=['忘了','答错','猜对','模糊','掌握'],times=['5 分钟','10 分钟','30 分钟','2 小时','1 天','2 天','3 天']
+function reset(){
+ clearTimeout(autoTimer)
+ chosen=[];draft='';steps=0;revealed=showList=hold=hint=explain=false;guessBase=null
+}
+function current(){const s=state.session;return byId.get(s.ids[s.index])}
+function result(s){return s.again?null:s.results[s.ids[s.index]]}
+function cancel(){
+ clearTimeout(autoTimer)
+ hold=true
+ const next=$('[data-do="next"]')
+ if(next)next.textContent='下一题 →'
+ const pause=$('[data-do="hold"]')
+ if(pause)pause.textContent='恢复连练'
+}
 function grade(r){
- let x=current(),s=state.session,t=rec(x)
- if(s.results[x.id])return
- let streak=r===4?(t.streak||0)+1:0,delay=r===4?Math.min(streak+3,6):r
- let time=Date.now()
- state.log[x.id]={...t,time,due:time+[5,10,30,120,1440,2880,4320][delay]*60000,wrong:r<=1||!!t.wrong&&streak<2,streak}
- s.results[x.id]={r,chosen,draft,delay}
- save();render()
+ const s=state.session,x=current()
+ if(result(s))return
+ const t=rec(x)
+ guessBase={...t}
+ state.log[x.id]=gradeRecord(x,r,t)
+ const retry=!!s.again
+ s.results[x.id]={r,chosen,draft,retry}
+ delete s.again
+ if(!retry&&r<4&&s.ids.length-count(s.results)>=3&&s.style!=='背题'){
+  s.queue??=[]
+  s.queue.push({id:x.id,at:count(s.results)+(r<2?4:6)})
+ }
+ save()
+}
+
+function next(){
+ const s=state.session
+ if(!s||s.until||!result(s))return
+ const n=count(s.results),end=n===s.ids.length
+ const q=s.queue?.findIndex(it=>it.at<=n||end)??-1
+ if(q>=0){
+ const item=s.queue.splice(q,1)[0]
+ s.index=s.ids.indexOf(item.id)
+ s.again=true
+ }else if(end)return finishRound()
+ else do{s.index=(s.index+1)%s.ids.length}while(s.results[s.ids[s.index]])
+ save();reset();go('quiz')
+}
+function finishRound(){
+ last=state.session;delete state.session;save();reset();go('finish')
+}
+function examAnswer(){
+ const s=state.session,x=current()
+ s.results[x.id]={chosen,r:chosen.join('')===x.a?4:chosen.length?1:0}
+ if(count(s.results)===s.ids.length)return submitExam()
+ do{s.index=(s.index+1)%s.ids.length}while(s.results[s.ids[s.index]])
+ save();reset();go('quiz')
+}
+function submitExam(){
+ const s=state.session
+ for(const id of s.ids){
+ const x=byId.get(id),ans=s.results[id]??={chosen:[],r:0}
+ state.log[id]=gradeRecord(x,ans.r,rec(x))
+ }
+ finishRound()
+}
+function clockText(s){
+ const t=Math.max(0,Math.ceil((s.until-Date.now())/1000))
+ return Math.floor(t/60)+':'+String(t%60).padStart(2,'0')
+}
+function choicesHtml(x,s,ans,seen,check){
+ let labels=x.k==='判断'?['√','×']:Array.from('ABCDEFG'.slice(0,x.opts.length))
+ if(s.mix&&x.opts&&!/以上|上述|[A-G]和[A-G]|[A-G]、[A-G]/.test(x.opts.join(''))){
+ s.layout??={}
+ const old=s.layout[x.id]
+ if(!Array.isArray(old)||old.some(l=>typeof l!=='string'||l.length!==1)||old.slice().sort().join('')!==labels.join('')){
+  s.layout[x.id]=shuffle(labels);save()
+ }
+ labels=s.layout[x.id]
+ }
+ return `<div class="options">${labels.map(l=>{
+ const picked=ans.includes(l),right=x.a.includes(l),missing=x.k==='多选'&&ans.length&&!picked
+ let cls=picked?'selected':'',label=picked?'已选':''
+ if(seen&&check){
+ cls=right?missing?'miss':'right':picked?'bad':''
+ label=right?missing?'漏选':picked?'✓ 选对':'✓ 正解':picked?'✕ 选错':''
+ }
+ const content=x.k==='判断'?(l==='√'?'正确':'错误'):esc(x.opts[l.charCodeAt(0)-65])
+ return btn('pick:'+l,`<b>${l}</b><span>${content}</span>${label?`<i>${label}</i>`:''}`,'option '+cls,seen)
+ }).join('')}</div>`
 }
 function quiz(){
- const s=state.session,x=current(),res=s.results[x.id],judge=x.k==='判断',multi=x.k==='多选',choices=judge||x.opts,auto=choices&&!x.note,seen=revealed||res,ans=res?res.chosen:chosen,correct=ans.join('')===x.a,star=rec(x).star
- let options=''
- if(choices){
- let labels=judge?['√','×']:Array.from('ABCDEFG'.slice(0,x.opts.length))
- if(s.mix&&x.opts&&!/以上|上述|[A-G]和[A-G]|[A-G]、[A-G]/.test(x.opts.join(''))){
- s.layout??={};const old=s.layout[x.id]
- if(!Array.isArray(old)||old.some(l=>typeof l!=='string'||l.length!==1)||old.slice().sort().join('')!==labels.join(''))s.layout[x.id]=shuffle(labels)
- labels=s.layout[x.id];save()
- }
- options=`<div class="options ${judge?'judge':''}">${labels.map(l=>{
- const cls=seen&&auto&&x.a.includes(l)?'right':ans.includes(l)?seen&&auto?'bad':'selected':''
- return btn('pick:'+l,`<b>${l}</b><span>${judge?(l==='√'?'正确':'错误'):esc(x.opts[l.charCodeAt(0)-65])}</span>`,'option '+cls,!!seen)
- }).join('')}</div>`
- }else options=`${x.hint?hint?'<p class="tip">'+esc(x.hint)+'</p>':btn('hint','看回忆提示','link'):''}
- ${seen?(res?.draft||draft?'<p class="text">我的作答：'+esc(res?.draft||draft)+'</p>':''):`<textarea aria-label="我的作答" rows="2" maxlength="1600" placeholder="可在这里写答案，也可以先默背…">${esc(draft)}</textarea>`}`
+ const s=state.session,x=current(),exam=!!s.until,res=result(s),check=auto(x),choices=x.opts||x.k==='判断'
+ const read=s.style==='背题',seen=!exam&&(read||revealed||res),ans=res?.chosen||chosen
+ const scored=res&&check&&!read,ok=res&&res.r>=2,delay=interval(rec(x),subject(x))
+ const letters=a=>x.k==='判断'?(a==='√'?'正确':a==='×'?'错误':'未作答'):a||'未作答'
+ const label=scored?(ok?'✓ 回答正确':res.r===0?'未作答':'✕ 回答错误'):'参考答案'
+ const summary=scored?`<div class="feedback ${ok?'pass':'fail'}" role="status"><b>${label}</b><span>你选 ${esc(letters(ans.join('')))}　正确 ${esc(letters(x.a))}</span></div>`:''
+ const sheet=showList?'<div class="chips sheet">'+s.ids.map((id,i)=>{
+ const r=s.results[id]
+ return btn('jump:'+i,(i+1)+(r&&!exam?(r.r<=1?' ✕':r.r<4?' ?':' ✓'):''),i===s.index?'active':!r?'':exam?'soft':r.r<=1?'bad':r.r<4?'miss':'right',!!exam&&!!r||s.again)
+ }).join('')+'</div>':''
  let actions=''
- if(!seen){
- actions=`<div class="actions">${choices?btn('forget','不会','soft'):''}${btn('reveal',choices?'提交答案':x.steps?'查看完整讲解':'查看答案','primary',choices&&!chosen.length)}</div>`
- }else if(res){
- actions=`<div class="actions"><small>${rates[res.r]} · ${times[res.delay]}后复习</small>${btn('next',Object.keys(s.results).length===s.ids.length?'本轮小结':'下一题 '+ico('go'),'primary')}</div>`
+ if(res&&!exam){
+ const fast=pref.auto&&!hold
+ const guess=scored&&res.r===4&&guessBase
+ actions=`${guess?btn('guess','猜对了','soft'):''}${pref.auto?btn('hold',hold?'恢复连练':'暂停切题','soft'):''}${btn('next',fast?'下一题 →':count(s.results)===s.ids.length&&!s.queue?.length?'本轮小结':'下一题 →','primary')}`
+ }else if(seen){
+ actions=[0,3,4].map(r=>btn('rate:'+r,r===4?'会了':rates[r],r===4?'primary':'soft')).join('')
  }else{
- const rs=auto?(correct?[2,4]:chosen.length?[1]:[0]):[0,3,4]
- actions=`<div class="actions">${rs.map(r=>btn('rate:'+r,(r===1||auto&&r===0?'记入错题本':rates[r]),r===4||rs.length===1?'primary':'soft')).join('')}</div>`
+ const instant=choices&&x.k!=='多选'&&pref.instant
+ actions=(choices?btn('forget',exam?'跳过':'不会','soft'):'')+(instant?'<small>点选即提交</small>':btn('reveal',choices?'提交答案':x.steps?'查看完整讲解':'查看答案','primary',choices&&!chosen.length))
  }
-
  return `<div class="narrow">
- <div class="row">${btn('home',ico('back')+' 暂停','link')}${btn('list',ico('list')+' '+(s.index+1)+' / '+s.ids.length,'link')}</div>
- ${meter(Object.keys(s.results).length,s.ids.length)}
- ${showList?'<div class="chips sheet">'+s.ids.map((id,i)=>btn('jump:'+i,i+1,s.results[id]?'active':'')).join('')+'</div>':''}
- <div class="panel card"><div class="row"><small>${x.course} / ${x.unit}</small>${btn('fav',ico('star',22),star?'square starred':'square')}</div>
- <span class="tag">${x.k} · 第 ${x.n} 题</span>
- ${x.id.startsWith('ca')?'<details open><summary>专题条件</summary><small>'+condition+'</small></details>':''}
- <h3 class="text">${esc(x.q)}</h3>${options}
- ${x.steps?`<div class="steps"><small>AI 分步讲解</small>${x.steps.slice(0,seen?99:steps).map((t,i)=>'<p><b>'+(i+1)+'</b>'+esc(t)+'</p>').join('')}${!seen&&steps<x.steps.length?btn('step',steps?'展开下一步':'先看第一步','link'):''}</div>`:''}
+ <div class="row">${btn('home',ico('back')+' 暂停','link')}
+ ${exam?btn('turnIn','交卷 <span id="examClock">'+clockText(s)+'</span>','link'):btn('toggle',pref.auto?'自动切题 · 开':'自动切题 · 关','link')}
+ ${btn('list',ico('list')+' '+(s.index+1)+' / '+s.ids.length,'link')}</div>
+ ${meter(count(s.results),s.ids.length)}${sheet}
+ <div class="panel card"><div class="row"><small>${esc(x.course)} / ${esc(x.unit)}</small>${btn('fav',ico('star',22),rec(x).star?'square starred':'square')}</div>
+ <span class="tag">${x.k} · 第 ${esc(x.n)} 题</span> <small>${exam?'限时模拟':s.again||res?.retry?'穿插复习':read?'背题模式':'Lv.'+level(rec(x))+' '+levels[level(rec(x))]}</small>
+ ${x.id.startsWith('ca')?'<details open><summary>专题条件</summary><small>'+esc(condition)+'</small></details>':''}
+ <h3 class="text">${esc(x.q)}</h3>
+ ${choices?choicesHtml(x,s,ans,seen,check):`${x.hint&&!seen?hint?'<p class="tip">'+esc(x.hint)+'</p>':btn('hint','看回忆提示','link'):''}
+ ${seen?(res?.draft||draft?'<p class="text">我的作答：'+esc(res?.draft||draft)+'</p>':''):`<textarea aria-label="我的作答" maxlength="500" rows="2" placeholder="写下答案，或先在心中作答…">${esc(draft)}</textarea>`}`}
+ ${summary}
+ ${x.steps?`<div class="steps"><small>分步讲解</small>${x.steps.slice(0,seen?99:steps).map((t,i)=>'<p><b>'+(i+1)+'</b>'+esc(t)+'</p>').join('')}${!seen&&steps<x.steps.length?btn('step',steps?'展开下一步':'先看第一步','link'):''}</div>`:''}
  ${seen?`<div class="answer">${x.note?'<div class="note">'+esc(x.note)+'</div>':''}
- <strong>${x.steps?'题库原解':auto?(correct?'答对了':'再记一次')+' · 答案 '+x.a:'参考答案'}</strong>
- ${auto?'':'<div class="text">'+esc(x.a)+'</div>'}
- ${x.ex?'<div class="text explain">'+esc(x.ex)+'</div>':''}</div>`:''}
- ${actions}</div></div>`
+ ${scored?'':`<strong>${x.steps?'题库原解':'参考答案'}</strong><div class="text">${esc(x.a)}</div>`}
+ ${res?`<small>${res.r===2?'猜对 · ':''}${timeName(delay)}后复习${rec(x).wrong?' · 已入错题本':''}</small>`:''}
+ ${x.ex?`<details id="analysis" ${explain||read?'open':''}><summary>详细解析</summary><div class="text explain">${esc(x.ex)}</div></details>`:''}</div>`:''}
+ </div><div class="actions dock">${actions}</div></div>`
 }
 
-let last
 function finish(){
- const results=Object.values(last.results),retry=results.filter(x=>x.r!==4).length
- return `<div class="narrow">${back()}<div class="panel"><small>${esc(last.title)}</small><h1>本轮完成 · ${results.length} 题</h1><p>掌握 ${results.length-retry} 题，${retry?'还有 '+retry+' 题需要巩固。':'本轮全部掌握。'}</p>
- ${rates.map((t,i)=>'<div class="item row">'+t+'<b>'+results.filter(x=>x.r===i).length+'</b></div>').join('')}
- ${btn(retry?'retry':'home',retry?'再练未掌握的题':'返回首页','primary full')}</div></div>`
+ const xs=last.ids.map(id=>byId.get(id)),weak=xs.filter(x=>last.results[x.id].r<4)
+ return `<div class="narrow">${back()}<div class="panel"><small>${esc(last.title)}</small>
+ <h2>${last.until?'模拟成绩':'本轮答对或会做'}　${xs.length-weak.length} / ${xs.length}</h2>
+ <p>${last.until?'每题 1 分，未答计 0 分。':'按每题最后一次作答统计，猜对和模糊仍需巩固。'}</p>
+ <div class="chips">${weak.length?btn('redo','再练薄弱题 · '+weak.length,'active'):''}${btn('daily','智能连练')}</div>
+ ${xs.map((x,i)=>{
+ const a=last.results[x.id]
+ return `<details><summary><strong class="${a.r<=1?'bad':a.r<4?'miss':'right'}">${rates[a.r]}</strong>　${i+1}. ${esc(x.q)}</summary>
+ <p>我的作答：${esc(a.chosen.join('')||a.draft||'—')}</p>
+ ${x.opts?choicesHtml(x,{mix:false},a.chosen,true,auto(x)):''}
+ <p class="text">参考：${esc(x.a)}</p>${esc(x.note||x.ex||'')}</details>`
+ }).join('')}</div></div>`
 }
 function backup(){
- return `<div class="narrow">${back()}<h2>同步与备份</h2><div class="panel">
- <h3>已练 ${bank.filter(done).length} 题</h3><p>同一仓库的设备会自动同步。换设备前请等到「已同步」。首次迁移旧版记录时，先在旧版导出，再到这里导入。导入会采用文件中的答题位置。</p>
- <div class="chips">${btn('export','导出进度','primary')}${btn('import','导入进度','soft')}</div>
- <h4>本机连接</h4><p>退出后，本机令牌、题库和进度缓存会清除，私有仓库里的记录会保留。</p><div class="chips"><button id="retrySync" class="soft">立即同步</button><button id="signout" class="soft">退出本机</button></div><h4>复习间隔</h4><p>忘了 5 分钟，答错 10 分钟，猜对 30 分钟，模糊 2 小时。独立掌握后依次间隔 1、2、3 天。错题连续掌握两次后移出。</p>
- <h4>题库来源</h4><p>道路工程材料（第 3 版）期末复习标准题库 · 数学建模复习题库 (1) 及交通流专题 · 运输经济学模块一至六。争议题请按老师口径自评。</p></div></div>`
+ return `<div class="narrow">${back()}<div class="panel">
+ <h2>连练设置</h2>
+ ${[['instant','单选、判断点选即提交'],['auto','判分后自动切题'],['large','大字显示'],['dark','深色模式']].map(([k,t])=>`<label class="setting">${t}<input data-pref="${k}" type="checkbox" ${pref[k]?'checked':''}></label>`).join('')}
+ ${group('自动切题速度 · 答对 / 答错','pace',[[1,'1 / 4 秒'],[1.6,'1.6 / 5 秒'],[3,'3 / 8 秒']],pref.pace)}
+ <p>展开解析、滚动阅读或离开页面时暂停。自评后直接进入下一题。显示和速度只保存在这台设备。</p>
+ <h2>考试日期</h2>
+ ${courses.map((c,i)=>`<label class="setting">${c} · ${stage(i)}<input type="date" data-date="${i}" value="${esc(dateOf(i))}"></label>`).join('')}
+ <p>考前 7 天进入冲刺，前一天和当天进入突击。智能连练优先安排临考课程和到期错题。错题在两次间隔至少 30 分钟的独立答对后移出错题本。</p>
+ <h2>同步与备份</h2>
+ <p>换设备前请等到「已同步」。导入会合并作答记录，并采用备份的练习位置。退出本机会清除本机缓存，保留云端记录。</p>
+ <div class="chips">${btn('export','导出进度')+btn('import','导入进度')}<button id="retrySync">立即同步</button><button id="signout">退出本机</button></div></div></div>`
 }
 function render(){
- $('nav').innerHTML=Object.entries(sections).map(([key,t])=>btn(key,ico(key)+t+(key==='clock'&&bank.some(due)?'<em>'+bank.filter(due).length+'</em>':''),((view==='setup'?mode:view)===key||view==='setup'&&mode==='all'&&key==='home')?'active':'')).join('')
+ document.body.classList.toggle('training',view==='quiz')
+ for(const key of ['large','dark'])document.body.classList.toggle(key,pref[key])
+ $('nav').innerHTML=Object.entries(sections).map(([k,v])=>btn(k,ico(k)+v,(view==='setup'?mode==='all'?'home':mode:view)===k?'active':'')).join('')
  main.innerHTML=({home,setup,quiz,finish,backup})[view]()
 }
-function go(page){view=page;render();scrollTo(0,0)}
-function configure(i,m='all',k=''){scope=i;mode=m;kind=k;unit='';order='顺序';amount=10;go('setup')}
-function run(xs,title){
- if(state.session&&view!=='finish'&&!confirm('替换上次未完成的练习？已登记的成绩会保留。'))return
- start(xs,title)
+function go(v){
+ clearTimeout(autoTimer)
+ view=v;render();scrollTo(0,0)
 }
-function click(d){
- const [key,v]=d.split(':'),s=state.session
- if(['book','clock','star'].includes(key))return configure(-1,key)
- if(key==='home'||key==='backup')return go(key)
- if(key==='scope')return configure(+v)
- if(key==='kind')return configure(v==='计算'?2:-1,'all',v)
- if(key==='resume'){reset();return go('quiz')}
- if(key==='quick')return run(shuffle(bank.filter(x=>!['简答','计算'].includes(x.k))).slice(0,10),'三科随机练习')
- if(key==='review')return run(bank.filter(due).sort((a,b)=>rec(a).due-rec(b).due).slice(0,10),'到期复习')
- if(key==='retry')return start(last.ids.filter(id=>last.results[id].r!==4).map(id=>byId.get(id)),'再练一次')
- if(key==='course'){scope=+v;unit=kind=''}
- if(key==='unit'){unit=v;kind=''}
- if(key==='type')kind=v
- if(key==='order')order=v
- if(key==='amount')amount=+v
- if(key==='from'||key==='start'){
- let xs=pool()
- if(key==='from')xs=xs.slice(+v).concat(xs.slice(0,+v))
- else if(order==='随机')shuffle(xs)
- return run(xs.slice(0,amount||xs.length),(courses[scope]||titles[mode])+' '+kind)
+function arm(){
+ clearTimeout(autoTimer)
+ if(view!=='quiz'||!pref.auto||hold||showList||document.hidden||explain)return
+ const s=state.session,a=result(s),id=s.ids[s.index]
+ if(!a||s.until)return
+ const delay=1000*(a.r===4?pref.pace:pref.pace===1?4:pref.pace===3?8:5)
+ const b=$('[data-do="next"]')
+ if(b&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const bar=document.createElement('i')
+ b.append(bar)
+ bar.animate([{transform:'scaleX(0)'},{transform:'scaleX(1)'}],delay)
  }
-
- if(key==='pick')chosen=current().k==='多选'?(chosen.includes(v)?chosen.filter(l=>l!==v):chosen.concat(v).sort()):[v]
- if(key==='fav'){let x=current(),t=rec(x);state.log[x.id]={...t,star:!t.star,changed:Date.now()};save();toast(t.star?'已取消收藏':'已收藏')}
- if(key==='list')showList=!showList
- if(key==='jump'){s.index=+v;save();reset();return go('quiz')}
- if(key==='step')steps++
- if(key==='hint')hint=true
- if(key==='forget')chosen=[]
- if(['forget','reveal'].includes(key))revealed=true
- if(key==='rate')return grade(+v)
- if(key==='next'){
- if(Object.keys(s.results).length===s.ids.length){last=s;delete state.session;save();return go('finish')}
- do{s.index=(s.index+1)%s.ids.length}while(s.results[s.ids[s.index]])
- save();reset();return go('quiz')
- }
- if(key==='export'){
- const a=document.createElement('a')
- a.href=URL.createObjectURL(new Blob([JSON.stringify({version:1,...state})],{type:'application/json'}))
- a.download='期末随练-'+Date.now()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);return
- }
- if(key==='import')return $('#file').click()
+ autoTimer=setTimeout(()=>{
+ if(view==='quiz'&&!hold&&!document.hidden&&state.session?.ids[state.session.index]===id&&result(state.session)?.r===a.r)next()
+ },delay)
+}
+function bringIntoView(target){
+ if(!target)return
+ const rect=target.getBoundingClientRect()
+ const offset=rect.bottom-$('.dock').getBoundingClientRect().top+12
+ if(offset>0)scrollBy(0,Math.max(0,Math.min(rect.top-80,offset)))
+}
+function answer(){
+ const s=state.session,x=current()
+ if(s.until)return examAnswer()
+ revealed=true
+ if(auto(x))grade(!chosen.length?0:chosen.join('')===x.a?4:1)
  render()
- if(['step','reveal','forget','rate'].includes(key)){
- const first=key==='rate'?$('.actions'):key==='step'?$('.steps p:last-of-type'):$('.steps')||$('.answer')
- const top=first.getBoundingClientRect().top
- const bottom=$('.actions').getBoundingClientRect().bottom
- const edge=innerHeight-(matchMedia('(max-width:690px)').matches?112:24)
- if(bottom>edge)scrollBy(0,Math.max(0,Math.min(top-22,bottom-edge)))
+ bringIntoView($('.feedback')||$('.steps')||$('.answer'))
+ arm()
+}
+
+function action(cmd){
+ const [k,...parts]=cmd.split(':'),v=parts.join(':'),s=state.session
+ if(k==='home'||k==='backup')return go(k)
+ if(k in sections)return configure(-1,k)
+ if(k==='scope')return configure(+v)
+ if(k==='kind')return configure(-1,'all',v)
+ if(k==='daily')return start(daily().slice(0,50),'智能连练')
+ if(k==='redo')return start(last.ids.filter(id=>last.results[id].r<4).map(id=>byId.get(id)),'巩固薄弱题')
+ if(k==='resume'){
+ reset()
+ if(s.until&&s.until<=Date.now())return submitExam()
+ go('quiz')
+ if(result(s)&&!s.until)arm()
+ return
+ }
+ if(k==='export'){
+ const a=document.createElement('a')
+ a.href=URL.createObjectURL(new Blob([JSON.stringify({...state,version:1})],{type:'application/json'}))
+ a.download='期末随练-'+day()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500);return
+ }
+ if(k==='import')return $('#file').click()
+ if(k==='pace'){pref.pace=+v;return remember()}
+ if(view==='setup'){
+ switch(k){
+ case 'course':scope=+v;unit=kind='';break
+ case 'unit':unit=v;kind='';break
+ case 'type':kind=v;break
+ case 'order':order=v;break
+ case 'amount':amount=+v;break
+ case 'format':format=v;if(v==='模拟考试'&&!['单选','多选','判断'].includes(kind))kind='';break
+ case 'from':case 'start':{
+ let xs=pool()
+ if(k==='from')xs=xs.slice(+v).concat(xs.slice(0,+v))
+ else if(order==='随机')shuffle(xs)
+ else if(order==='薄弱优先')xs=prioritize(xs)
+ return start(xs.slice(0,amount||xs.length),(courses[scope]||sections[mode]||'综合')+' · '+(kind||format),format)
+ }
+ }
+ return render()
+ }
+ if(view!=='quiz')return
+ const x=current(),res=result(s)
+ if(s.until&&s.until<=Date.now())return submitExam()
+ switch(k){
+ case 'pick':
+ if(res||revealed||s.style==='背题')return
+ showList=false
+ if(x.k==='多选')chosen=chosen.includes(v)?chosen.filter(l=>l!==v):[...chosen,v].sort()
+ else{chosen=[v];if(pref.instant)return answer()}
+ break
+ case 'forget':chosen=[];return answer()
+ case 'reveal':return answer()
+ case 'rate':grade(+v);return next()
+ case 'next':return next()
+ case 'guess':{
+ if(!guessBase||res?.r!==4)return
+ const {star,changed}=rec(x)
+ state.log[x.id]=gradeRecord(x,2,{...guessBase,star,changed})
+ res.r=2
+ if(!res.retry&&s.ids.length-count(s.results)>=3)(s.queue??=[]).push({id:x.id,at:count(s.results)+6})
+ save();return next()
+ }
+ case 'list':if(res)cancel();showList=!showList;break
+ case 'jump':s.index=+v;save();reset();hold=!!result(s);return go('quiz')
+ case 'fav':state.log[x.id]={...rec(x),star:!rec(x).star,changed:Date.now()};save();if(res)cancel();break
+ case 'turnIn':if(confirm('确认交卷？未作答题目按 0 分计。'))return submitExam();return
+ case 'hint':hint=true;break
+ case 'step':steps++;render();return bringIntoView($('.steps p:last-of-type'))
+ case 'toggle':pref.auto=!pref.auto;hold=false;remember();return arm()
+ case 'hold':hold=!hold;explain=false;render();return arm()
+ }
+ render()
+}
+function remember(){
+ try{storage.setItem(optionsKey,JSON.stringify(pref))}catch{$('#warning').hidden=false}
+ render()
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button[data-do]')
+ if(b&&!b.disabled)action(b.dataset.do)
+})
+function pause(){
+ if(view==='quiz'&&result(state.session)&&!state.session.until&&!hold)cancel()
+}
+main.addEventListener('toggle',e=>{
+ if(e.target.id==='analysis'&&e.target.isConnected){
+ explain=e.target.open
+ if(explain)pause()
+ }
+},true)
+for(const ev of ['wheel','touchmove'])addEventListener(ev,pause,{passive:true})
+main.addEventListener('pointerdown',e=>{
+ if(e.target.closest('.card')&&!e.target.closest('button'))pause()
+})
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()})
+addEventListener('blur',pause)
+document.addEventListener('keydown',e=>{
+ if(view!=='quiz'||e.repeat||e.altKey||e.metaKey||e.ctrlKey||e.target.matches('input,textarea,summary,button'))return
+ let b
+ if(/^[1-7]$/.test(e.key))b=main.querySelectorAll('.option')[+e.key-1]
+ if(e.key==='Enter'||e.key===' ')b=$('[data-do="next"]')||$('[data-do="reveal"]')
+ if(b){e.preventDefault();b.click()}
+})
+main.oninput=e=>{
+ const t=e.target
+ if(t.matches('textarea'))draft=t.value
+ if(t.id==='search'&&!e.isComposing){
+ const pos=t.selectionStart;query=t.value;render()
+ $('#search').focus({preventScroll:true});$('#search').setSelectionRange(pos,pos)
  }
 }
-document.addEventListener('click',e=>{let b=e.target.closest('button[data-do]');if(b&&!b.disabled)click(b.dataset.do)})
-main.oninput=e=>{if(e.target.matches('textarea'))draft=e.target.value;if(e.target.id==='mix'){state.mix=e.target.checked;save()}}
+main.onchange=e=>{
+ const t=e.target
+ if(t.id==='mix'){state.mix=t.checked;save()}
+ if(t.dataset.pref){pref[t.dataset.pref]=t.checked;remember()}
+ if(t.dataset.date){
+ state.dates={...state.dates,[t.dataset.date]:t.value}
+ state.planAt=Math.max(Date.now(),(state.planAt||0)+1);save();render()
+ }
+}
+
 $('#file').onchange=async e=>{
  try{
  const data=JSON.parse(await e.target.files[0].text()),s=data.session
  if(data.version!==1||!data.log)throw Error()
- let log={...state.log}
- for(let [id,t] of Object.entries(data.log)){
+ const log={...state.log}
+ for(const [id,t] of Object.entries(data.log)){
  if(!byId.has(id)||!t||typeof t!=='object')throw Error()
  log[id]=mergeItem(log[id],t)
  }
- let session
  if(s){
- if(!Array.isArray(s.ids)||!s.ids.every(id=>byId.has(id))||!Number.isInteger(s.index)||!s.ids[s.index]||new Set(s.ids).size!==s.ids.length)throw Error()
- const results={}
- for(let [id,r] of Object.entries(s.results)){
- if(!s.ids.includes(id)||!Array.isArray(r.chosen)||!Number.isInteger(r.r)||!rates[r.r])throw Error()
- results[id]={chosen:r.chosen.map(String),draft:String(r.draft),r:r.r,delay:Number(r.delay)}
- }
- session={ids:s.ids,index:s.index,title:String(s.title),results,mix:!!s.mix}
+ validateSession(s)
+ s.title=String(s.title)
+ for(const a of Object.values(s.results)){a.chosen=a.chosen.map(String);a.draft=String(a.draft||'')}
  }
  if(!confirm('合并练习记录并使用备份中的答题位置？'))return
- state={...state,log,mix:!!data.mix,session};save();go('home');toast('进度已导入')
+ state={...state,log,mix:!!data.mix,session:s}
+ if(data.dates){state.dates=data.dates;state.planAt=Date.now()}
+ save();go('home');toast('进度已导入')
  }catch{toast('无法识别，请选择本应用导出的 JSON 文件')}finally{e.target.value=''}
 }
-$('.square').innerHTML=ico('backup',22)
-setInterval(()=>{if(view==='home'||view==='setup'&&mode==='clock'&&!document.querySelector('details[open]'))render()},30000)
+function validateSession(s){
+ if(!Array.isArray(s.ids)||!Number.isInteger(s.index)||!s.ids[s.index]||!s.ids.every(id=>byId.has(id))||new Set(s.ids).size!==s.ids.length||!s.results)throw Error('文件异常')
+ const ids=new Set(s.ids)
+ for(const [id,a] of Object.entries(s.results)){
+ if(!ids.has(id)||!Array.isArray(a.chosen)||!Number.isInteger(a.r)||!rates[a.r])throw Error('文件异常')
+ }
+ if(s.queue&&(!Array.isArray(s.queue)||s.queue.some(t=>!ids.has(t.id)||!Number.isInteger(t.at))))throw Error('文件异常')
+}
+$('.bar .square').innerHTML=ico('backup',22)
+setInterval(()=>{
+ const s=state.session
+ if(view==='quiz'&&s?.until){
+ if(s.until<=Date.now())submitExam()
+ else $('#examClock').textContent=clockText(s)
+ }
+},1000)
+setInterval(()=>{if(view==='home')render()},30000)
 render()
 startSync()
+
 }
 })()
 </script></body></html>

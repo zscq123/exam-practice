@@ -1,4 +1,4 @@
-const cache='exam-practice-github-1'
+const cache='exam-practice-github-2'
 self.addEventListener('install',e=>e.waitUntil(caches.open(cache).then(c=>c.addAll(['./','./index.html','./manifest.webmanifest','./icon192.png','./icon512.png'])).then(()=>self.skipWaiting())))
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()))
 self.addEventListener('fetch',e=>{
@@ -7,5 +7,5 @@ self.addEventListener('fetch',e=>{
  e.respondWith(fetch(req).then(async r=>{
  if(r.ok)await (await caches.open(cache)).put(req,r.clone())
  return r
- }).catch(()=>caches.match(req)))
+ }).catch(()=>caches.open(cache).then(c=>c.match(req))))
 })
